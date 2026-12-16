@@ -1430,22 +1430,22 @@ dependencies = [
 
 [[package]]
 name = "grantry"
-version = "0.6.1"
+version = "0.6.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "528f1f86b853430bc14573e3c98929eb414e4887f1b00a3ef0f31c817506804d"
+checksum = "0215ed1072958f7ff6d3f2f57d7cacdc2798de0e1aa1ea1681fb6dfabfde81fd"
 dependencies = [
  "async-trait",
  "axum",
- "base64 0.22.1",
+ "base64 0.23.1",
  "bytes",
  "hex",
- "hmac 0.12.1",
+ "hmac 0.13.0",
  "jiff",
  "jsonwebtoken",
- "rand 0.9.5",
+ "rand 0.10.0",
  "serde",
  "serde_json",
- "sha2 0.10.9",
+ "sha2 0.11.3",
  "subtle",
  "thiserror 2.0.21",
  "tokio",
@@ -1455,9 +1455,9 @@ dependencies = [
 
 [[package]]
 name = "grantry-redis"
-version = "0.2.1"
+version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bdf0643cfa41781863f50a41bf7777552b9fe4d2cfd24ef905859000c768ca54"
+checksum = "7c08b06464ffb0b46b61ee30a43a524509167afad4bba1a3e69ad45576f3cd0c"
 dependencies = [
  "async-trait",
  "grantry",
@@ -3026,9 +3026,9 @@ checksum = "973443cf09a9c8656b574a866ab68dfa19f0867d0340648c7d2f6a71b8a8ea68"
 
 [[package]]
 name = "redis"
-version = "1.8.4"
+version = "1.8.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ece4ecb6aedca8e106b6c9adde031be35d31e0e8573cc90c4370e4709a2e715f"
+checksum = "83cab959dede97fd49a1b0bdceb5cecede918c8ae4d64f1002a85d9d7e37555d"
 dependencies = [
  "arc-swap",
  "arcstr",
@@ -4015,9 +4015,9 @@ checksum = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
 
 [[package]]
 name = "tokio"
-version = "1.54.1"
+version = "1.54.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+checksum = "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312"
 dependencies = [
  "bytes",
  "libc",
